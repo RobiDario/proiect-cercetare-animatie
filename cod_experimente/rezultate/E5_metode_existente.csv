@@ -1,0 +1,32 @@
+method,scene,param,ant_verdict,ant_beta,ant_phi_deg,sio_verdict,sio_E,ss_verdict,ss_A,ss_EV,ss_Ealpha_deg,ss_spearman
+Wang (filtru cartoon),deplasare liniara,0.0,absent,0.00315457413249211,0.0,absent,-0.011546015712682371,,,,,
+Wang (filtru cartoon),saritura fara anticipare,0.0,absent,0.01089124104714996,0.0,n/a,,,,,,
+Wang (filtru cartoon),deplasare liniara,0.5,absent,0.019089484198712408,0.0,absent,-0.007513700858599606,,,,,
+Wang (filtru cartoon),saritura fara anticipare,0.5,correct,0.057995822485313014,0.0,absent,-0.023057838994596534,,,,,
+Wang (filtru cartoon),deplasare liniara,1.0,correct,0.0338902714190434,0.0,wrong,-0.03456469716453996,,,,,
+Wang (filtru cartoon),saritura fara anticipare,1.0,correct,0.09838247349368885,0.0,wrong,-0.03170672521319525,,,,,
+Wang (filtru cartoon),deplasare liniara,2.0,correct,0.06067987164387903,0.0,wrong,-0.06172643381871293,,,,,
+Wang (filtru cartoon),saritura fara anticipare,2.0,correct,0.1646780943962488,0.0,wrong,-0.07678747171439212,,,,,
+Wang (filtru cartoon),deplasare liniara,4.0,correct,0.10709449220161453,0.0,wrong,-0.05701871368938108,,,,,
+Wang (filtru cartoon),saritura fara anticipare,4.0,correct,0.26127231016128166,0.0,wrong,-0.05812163974909458,,,,,
+Wang (filtru cartoon),deplasare liniara,8.0,exaggerated,0.4293428212113014,0.0,wrong,-0.08593880754174005,,,,,
+Wang (filtru cartoon),saritura fara anticipare,8.0,exaggerated,0.37506995608104143,0.0,wrong,-0.12032348354556713,,,,,
+Wang (filtru cartoon),deplasare liniara,16.0,exaggerated,0.6030344375077528,0.0,wrong,-0.11683274620894227,,,,,
+Wang (filtru cartoon),saritura fara anticipare,16.0,exaggerated,0.48237366349848476,0.0,wrong,-0.08694864080781023,,,,,
+Wang (filtru cartoon),deplasare liniara,32.0,exaggerated,0.7527425393475852,0.0,wrong,-0.11323595868440288,,,,,
+Wang (filtru cartoon),saritura fara anticipare,32.0,exaggerated,0.5774026117037995,0.0,wrong,-0.14204719709723074,,,,,
+Chenney (alungire),"minge, s_max=1.2",0.0,,,,,,absent,0.0,0.0,0.0,0.0
+Chenney (alungire),"minge, s_max=1.2",0.1,,,,,,correct,0.07552737374700347,2.220446049250313e-16,1.8979339027649693,0.9915345594690707
+Chenney (alungire),"minge, s_max=1.2",0.3,,,,,,correct,0.129236416815258,2.220446049250313e-16,2.0563514926985493,0.9799420843088282
+Chenney (alungire),"minge, s_max=1.2",1.0,,,,,,correct,0.17277659479221197,2.220446049250313e-16,2.2581348830133505,0.9807439113740115
+Chenney (alungire),"minge, s_max=1.2",3.0,,,,,,correct,0.19032619821004437,2.220446049250313e-16,2.3857213561343547,0.983113922781421
+Chenney (alungire),"minge, s_max=1.5",0.0,,,,,,absent,0.0,0.0,0.0,0.0
+Chenney (alungire),"minge, s_max=1.5",0.1,,,,,,correct,0.1888444547711361,2.220446049250313e-16,1.9110346889874381,0.9800395475834558
+Chenney (alungire),"minge, s_max=1.5",0.3,,,,,,correct,0.32346818540251143,2.220446049250313e-16,2.0730471298343183,0.9796854146186038
+Chenney (alungire),"minge, s_max=1.5",1.0,,,,,,correct,0.4321524393598406,2.220446049250313e-16,2.2700821219414524,0.9805207809294729
+Chenney (alungire),"minge, s_max=1.5",3.0,,,,,,correct,0.47586475192839583,2.220446049250313e-16,2.3914168720754394,0.9832217336153779
+Chenney (alungire),"minge, s_max=2.0",0.0,,,,,,absent,0.0,0.0,0.0,0.0
+Chenney (alungire),"minge, s_max=2.0",0.1,,,,,,correct,0.37775900957514064,2.220446049250313e-16,1.9285344221472311,0.9801927624041772
+Chenney (alungire),"minge, s_max=2.0",0.3,,,,,,exaggerated,0.6479179635703811,2.220446049250313e-16,2.0910542437896176,0.9797019304497544
+Chenney (alungire),"minge, s_max=2.0",1.0,,,,,,exaggerated,0.8647825531305176,2.220446049250313e-16,2.279836794788899,0.9806676477584185
+Chenney (alungire),"minge, s_max=2.0",3.0,,,,,,exaggerated,0.951833073205006,4.440892098500626e-16,2.3952624799620845,0.9832406977800785
