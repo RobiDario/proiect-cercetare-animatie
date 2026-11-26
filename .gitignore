@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+~$*.docx
+cod_experimente/raport/
+cod_experimente/rezultate/animatii/
