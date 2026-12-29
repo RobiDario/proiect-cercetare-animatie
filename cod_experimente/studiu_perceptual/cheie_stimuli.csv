@@ -1,0 +1,21 @@
+cod,principiu,conditie,parametri,verdict_metrica,problema,durata_s
+S01,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+S02,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+S03,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+S04,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+S05,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+S06,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+S07,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+S08,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+S09,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+S10,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+S11,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+S12,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+S13,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+S14,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+S15,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+S16,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+S17,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+S18,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+S19,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+S20,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
