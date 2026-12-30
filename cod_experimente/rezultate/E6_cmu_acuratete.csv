@@ -1,0 +1,9 @@
+set,principiu,varianta,n,acuratete
+mana,arc,drum_drept,41,1.0
+mana,arc,drum_zigzag,41,1.0
+mana,sio,easing_inversat,41,0.9024390243902439
+mana,sio,viteza_constanta,41,0.9512195121951219
+sarituri,ant,anticipare_exagerata,15,1.0
+sarituri,ant,fara_anticipare,15,1.0
+sarituri_repetate,ant,anticipare_exagerata,10,0.2
+sarituri_repetate,ant,fara_anticipare,10,0.8

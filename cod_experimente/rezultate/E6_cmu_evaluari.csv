@@ -1,0 +1,322 @@
+set,fisier,descriere,miscare,principiu,varianta,asteptat,verdict,problema,ant_raport_inapoi,ant_unghi,durata_ghemuire_s,sio_index,arc_inaltime,arc_wiggle,durata_s
+sarituri,13_11,forward jump,0,ant,natural,,exaggerated,0.0,0.3854200740345659,0.0,0.8,,,,
+sarituri,13_11,forward jump,0,ant,fara_anticipare,absent,absent,0.0,0.0029589525100938586,0.0,0.8,,,,
+sarituri,13_11,forward jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.5404595425614781,0.0,0.8,,,,
+sarituri,13_13,forward jump,0,ant,natural,,correct,0.0,0.3122526898137904,0.0,0.8,,,,
+sarituri,13_13,forward jump,0,ant,fara_anticipare,absent,absent,0.0,0.0005008768147576349,0.0,0.8,,,,
+sarituri,13_13,forward jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.5063348292843939,0.0,0.8,,,,
+sarituri,13_19,forward jump,0,ant,natural,,correct,0.0,0.28500409819803735,0.0,0.8,,,,
+sarituri,13_19,forward jump,0,ant,fara_anticipare,absent,absent,0.0,0.0007377840809080702,0.0,0.8,,,,
+sarituri,13_19,forward jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.48769097027311625,0.0,0.8,,,,
+sarituri,13_32,forward jump,0,ant,natural,,exaggerated,0.0,0.3833615222906472,0.0,0.8,,,,
+sarituri,13_32,forward jump,0,ant,fara_anticipare,absent,absent,0.0,0.0012327039280779512,0.0,0.8,,,,
+sarituri,13_32,forward jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.5439368061512013,0.0,0.8,,,,
+sarituri,13_39,jump,0,ant,natural,,correct,0.0,0.13251175808354154,0.0,0.8,,,,
+sarituri,13_39,jump,0,ant,fara_anticipare,absent,absent,0.0,0.0003574652155350711,0.0,0.8,,,,
+sarituri,13_39,jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.41399027737830724,0.0,0.8,,,,
+sarituri,13_40,jump,0,ant,natural,,correct,0.0,0.3460460394056548,0.0,0.8,,,,
+sarituri,13_40,jump,0,ant,fara_anticipare,absent,absent,0.0,0.0006831628046209351,0.0,0.8,,,,
+sarituri,13_40,jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.5201192296823506,0.0,0.8,,,,
+sarituri,13_41,jump,0,ant,natural,,correct,0.0,0.32496128186305984,0.0,0.8,,,,
+sarituri,13_41,jump,0,ant,fara_anticipare,absent,absent,0.0,0.0008688620290261365,0.0,0.8,,,,
+sarituri,13_41,jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.5094904060537816,0.0,0.8,,,,
+sarituri,13_42,jump,0,ant,natural,,correct,0.0,0.3413536744232917,0.0,0.8,,,,
+sarituri,13_42,jump,0,ant,fara_anticipare,absent,absent,0.0,0.00025332433781492965,0.0,0.8,,,,
+sarituri,13_42,jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.5114706056937974,0.0,0.8,,,,
+sarituri,16_01,jump,0,ant,natural,,exaggerated,0.0,0.40983680225999225,0.0,0.5333333333333333,,,,
+sarituri,16_01,jump,0,ant,fara_anticipare,absent,absent,0.0,0.0022920429864476486,0.0,0.5333333333333333,,,,
+sarituri,16_01,jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.6386272438745878,0.0,0.5333333333333333,,,,
+sarituri,16_02,jump,0,ant,natural,,exaggerated,0.0,0.40085890271994956,0.0,0.5666666666666667,,,,
+sarituri,16_02,jump,0,ant,fara_anticipare,absent,absent,0.0,0.001769321028646859,0.0,0.5666666666666667,,,,
+sarituri,16_02,jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.6432315768060193,0.0,0.5666666666666667,,,,
+sarituri,16_05,forward jump,0,ant,natural,,correct,0.0,0.332133836570131,0.0,0.8,,,,
+sarituri,16_05,forward jump,0,ant,fara_anticipare,absent,absent,0.0,0.0030363232141136253,0.0,0.8,,,,
+sarituri,16_05,forward jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.5289638594748317,0.0,0.8,,,,
+sarituri,16_06,forward jump,0,ant,natural,,exaggerated,0.0,0.3690353937154126,0.0,0.8,,,,
+sarituri,16_06,forward jump,0,ant,fara_anticipare,absent,absent,0.0,0.0002335950828928298,0.0,0.8,,,,
+sarituri,16_06,forward jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.5413133775457046,0.0,0.8,,,,
+sarituri,16_07,forward jump,0,ant,natural,,correct,0.0,0.1792006694391313,0.0,0.8,,,,
+sarituri,16_07,forward jump,0,ant,fara_anticipare,absent,absent,0.0,0.001664811360625615,0.0,0.8,,,,
+sarituri,16_07,forward jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.4583930429299187,0.0,0.8,,,,
+sarituri,16_09,forward jump,0,ant,natural,,correct,0.0,0.20602410745975402,0.0,0.8,,,,
+sarituri,16_09,forward jump,0,ant,fara_anticipare,absent,absent,0.0,0.0012355312285372122,0.0,0.8,,,,
+sarituri,16_09,forward jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.4477652591133378,0.0,0.8,,,,
+sarituri,16_10,forward jump,0,ant,natural,,correct,0.0,0.3085821517660329,0.0,0.7666666666666667,,,,
+sarituri,16_10,forward jump,0,ant,fara_anticipare,absent,absent,0.0,0.0015250186164096687,0.0,0.7666666666666667,,,,
+sarituri,16_10,forward jump,0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.5253185783683432,0.0,0.7666666666666667,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",0,ant,natural,,exaggerated,0.0,0.4892353439943133,0.0,0.8,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",0,ant,fara_anticipare,absent,absent,0.0,0.0018062305911703878,0.0,0.8,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",0,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.606590072304359,0.0,0.8,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",1,ant,natural,,correct,0.0,0.08299589359991581,0.0,0.4,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",1,ant,fara_anticipare,absent,absent,0.0,0.001979512117909583,0.0,0.4,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",1,ant,anticipare_exagerata,exaggerated,correct,0.0,0.08299250340458621,0.0,0.4,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",2,ant,natural,,exaggerated,0.0,0.5299080775861837,0.0,0.5333333333333333,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",2,ant,fara_anticipare,absent,absent,0.0,0.0015833151718466093,0.0,0.5333333333333333,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",2,ant,anticipare_exagerata,exaggerated,exaggerated,0.0,0.6836070060528394,0.0,0.5333333333333333,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",3,ant,natural,,correct,0.0,0.18425970069410147,0.0,0.5666666666666667,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",3,ant,fara_anticipare,absent,absent,0.0,0.0007660978500943092,0.0,0.5666666666666667,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",3,ant,anticipare_exagerata,exaggerated,correct,0.0,0.18425970069410147,0.0,0.5666666666666667,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",4,ant,natural,,correct,0.0,0.16424619204198437,0.0,0.8,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",4,ant,fara_anticipare,absent,wrong,4.0,0.005031325674201323,180.0,0.8,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",4,ant,anticipare_exagerata,exaggerated,correct,0.0,0.16424619204198437,0.0,0.8,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",5,ant,natural,,absent,0.0,0.0,0.0,0.8,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",5,ant,fara_anticipare,absent,absent,0.0,0.0059563382875623275,0.0,0.8,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",5,ant,anticipare_exagerata,exaggerated,absent,0.0,0.0,0.0,0.8,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",6,ant,natural,,absent,0.0,0.0,0.0,0.7666666666666667,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",6,ant,fara_anticipare,absent,absent,0.0,0.0035847414481678134,0.0,0.7666666666666667,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",6,ant,anticipare_exagerata,exaggerated,absent,0.0,0.0,0.0,0.7666666666666667,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",7,ant,natural,,absent,0.0,0.0,0.0,0.26666666666666666,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",7,ant,fara_anticipare,absent,absent,0.0,0.009843751325186492,0.0,0.26666666666666666,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",7,ant,anticipare_exagerata,exaggerated,absent,0.0,0.0,0.0,0.26666666666666666,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",8,ant,natural,,wrong,4.0,0.15178783017966663,180.0,0.3,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",8,ant,fara_anticipare,absent,absent,0.0,0.0030794934846771573,0.0,0.3,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",8,ant,anticipare_exagerata,exaggerated,wrong,4.0,0.1274050999942364,180.0,0.3,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",9,ant,natural,,wrong,4.0,0.3159410261877984,180.0,0.3333333333333333,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",9,ant,fara_anticipare,absent,exaggerated,0.0,0.6682568119086839,0.0,0.3333333333333333,,,,
+sarituri_repetate,49_02,"jump up and down, hop on one foot",9,ant,anticipare_exagerata,exaggerated,wrong,4.0,0.34443762224348956,180.0,0.3333333333333333,,,,
+mana,13_26,"direct traffic, wave",LeftHand-0,sio,natural,,absent,0.20245192013521943,,,,-0.005061298003380486,,,1.1333333333333333
+mana,13_26,"direct traffic, wave",LeftHand-0,arc,natural,,wrong,3.6776491291547035,,,,,0.16707071820173178,0.02942119303323763,1.1333333333333333
+mana,13_26,"direct traffic, wave",LeftHand-0,sio,viteza_constanta,absent,absent,0.639796304736693,,,,-0.015994907618417327,,,1.1333333333333333
+mana,13_26,"direct traffic, wave",LeftHand-0,sio,easing_inversat,wrong,wrong,2.503914093239925,,,,-0.06259785233099813,,,1.1333333333333333
+mana,13_26,"direct traffic, wave",LeftHand-0,arc,drum_drept,absent,absent,1.4508273248305146e-31,,,,,1.5291641922425603e-33,1.1606618598644117e-33,1.1333333333333333
+mana,13_26,"direct traffic, wave",LeftHand-0,arc,drum_zigzag,wrong,wrong,4.538060543832187,,,,,0.16104922234891839,0.036304484350657494,1.1333333333333333
+mana,13_26,"direct traffic, wave",LeftHand-1,sio,natural,,correct,-3.193031745317566,,,,0.07982579363293915,,,0.6333333333333333
+mana,13_26,"direct traffic, wave",LeftHand-1,arc,natural,,wrong,7.406830445149935,,,,,0.10739587985735556,0.05925464356119948,0.6333333333333333
+mana,13_26,"direct traffic, wave",LeftHand-1,sio,viteza_constanta,absent,absent,0.4621940759221671,,,,-0.011554851898054178,,,0.6333333333333333
+mana,13_26,"direct traffic, wave",LeftHand-1,sio,easing_inversat,wrong,wrong,2.9961352526896623,,,,-0.07490338131724156,,,0.6333333333333333
+mana,13_26,"direct traffic, wave",LeftHand-1,arc,drum_drept,absent,absent,4.62860283662015e-31,,,,,7.858449393115124e-33,3.70288226929612e-33,0.6333333333333333
+mana,13_26,"direct traffic, wave",LeftHand-1,arc,drum_zigzag,wrong,wrong,8.687263145688592,,,,,0.12050499787397709,0.06949810516550874,0.6333333333333333
+mana,13_27,"direct traffic, wave, point",LeftHand-0,sio,natural,,correct,-1.932886193296636,,,,0.0483221548324159,,,0.43333333333333335
+mana,13_27,"direct traffic, wave, point",LeftHand-0,arc,natural,,wrong,5.776282646440395,,,,,0.12169330509380279,0.04621026117152316,0.43333333333333335
+mana,13_27,"direct traffic, wave, point",LeftHand-0,sio,viteza_constanta,absent,absent,0.32636382310778034,,,,-0.008159095577694508,,,0.43333333333333335
+mana,13_27,"direct traffic, wave, point",LeftHand-0,sio,easing_inversat,wrong,wrong,2.297755980800774,,,,-0.057443899520019354,,,0.43333333333333335
+mana,13_27,"direct traffic, wave, point",LeftHand-0,arc,drum_drept,absent,absent,1.5059338814110065e-31,,,,,2.2622057960289356e-33,1.2047471051288052e-33,0.43333333333333335
+mana,13_27,"direct traffic, wave, point",LeftHand-0,arc,drum_zigzag,wrong,wrong,5.936724280531764,,,,,0.1262782881922543,0.047493794244254116,0.43333333333333335
+mana,13_28,"direct traffic, wave, point",RightHand-0,sio,natural,,absent,-0.19090838033130234,,,,0.004772709508282558,,,0.7666666666666667
+mana,13_28,"direct traffic, wave, point",RightHand-0,arc,natural,,wrong,7.421858962344762,,,,,0.3968155938334295,0.0593748716987581,0.7666666666666667
+mana,13_28,"direct traffic, wave, point",RightHand-0,sio,viteza_constanta,absent,absent,0.15101730116098638,,,,-0.0037754325290246596,,,0.7666666666666667
+mana,13_28,"direct traffic, wave, point",RightHand-0,sio,easing_inversat,wrong,wrong,1.9809718913956316,,,,-0.04952429728489079,,,0.7666666666666667
+mana,13_28,"direct traffic, wave, point",RightHand-0,arc,drum_drept,absent,absent,3.09259814961273e-30,,,,,4.3399684017012367e-32,2.474078519690184e-32,0.7666666666666667
+mana,13_28,"direct traffic, wave, point",RightHand-0,arc,drum_zigzag,wrong,wrong,7.553139905328815,,,,,0.399980078631857,0.060425119242630526,0.7666666666666667
+mana,14_24,"direct traffic, wave, point",RightHand-0,sio,natural,,correct,-2.5670514570981284,,,,0.06417628642745321,,,0.7
+mana,14_24,"direct traffic, wave, point",RightHand-0,arc,natural,,correct,0.5979070441076575,,,,,0.16093075438045046,0.00478325635286126,0.7
+mana,14_24,"direct traffic, wave, point",RightHand-0,sio,viteza_constanta,absent,absent,0.8572903304288387,,,,-0.02143225826072097,,,0.7
+mana,14_24,"direct traffic, wave, point",RightHand-0,sio,easing_inversat,wrong,wrong,1.8367652436967221,,,,-0.045919131092418054,,,0.7
+mana,14_24,"direct traffic, wave, point",RightHand-0,arc,drum_drept,absent,absent,0.02629283999844564,,,,,0.0006128984622242215,0.00021034271998756512,0.7
+mana,14_24,"direct traffic, wave, point",RightHand-0,arc,drum_zigzag,wrong,wrong,2.1762669266061705,,,,,0.17318438556324756,0.017410135412849366,0.7
+mana,14_25,"direct traffic, wave, point",RightHand-0,sio,natural,,correct,-2.404417711241831,,,,0.06011044278104577,,,0.6666666666666666
+mana,14_25,"direct traffic, wave, point",RightHand-0,arc,natural,,correct,0.3992968380775539,,,,,0.2447478462169953,0.0031943747046204313,0.6666666666666666
+mana,14_25,"direct traffic, wave, point",RightHand-0,sio,viteza_constanta,absent,absent,-0.04416303286689072,,,,0.001104075821672268,,,0.6666666666666666
+mana,14_25,"direct traffic, wave, point",RightHand-0,sio,easing_inversat,wrong,absent,0.7304386541941061,,,,-0.018260966354852654,,,0.6666666666666666
+mana,14_25,"direct traffic, wave, point",RightHand-0,arc,drum_drept,absent,absent,0.02918684982702924,,,,,0.0007721679623972301,0.00023349479861623393,0.6666666666666666
+mana,14_25,"direct traffic, wave, point",RightHand-0,arc,drum_zigzag,wrong,wrong,1.753125563662229,,,,,0.24783043184967482,0.014025004509297832,0.6666666666666666
+mana,14_25,"direct traffic, wave, point",RightHand-1,sio,natural,,correct,-1.7473459025388283,,,,0.04368364756347071,,,0.8
+mana,14_25,"direct traffic, wave, point",RightHand-1,arc,natural,,wrong,2.2194720728841273,,,,,0.08030690982309063,0.017755776583073018,0.8
+mana,14_25,"direct traffic, wave, point",RightHand-1,sio,viteza_constanta,absent,absent,0.19961708519860677,,,,-0.004990427129965169,,,0.8
+mana,14_25,"direct traffic, wave, point",RightHand-1,sio,easing_inversat,wrong,wrong,1.7919628750718823,,,,-0.04479907187679706,,,0.8
+mana,14_25,"direct traffic, wave, point",RightHand-1,arc,drum_drept,absent,absent,6.110829578129789e-32,,,,,6.154688264778025e-34,4.888663662503831e-34,0.8
+mana,14_25,"direct traffic, wave, point",RightHand-1,arc,drum_zigzag,wrong,wrong,3.3709900118435003,,,,,0.08119675316788286,0.026967920094748004,0.8
+mana,14_25,"direct traffic, wave, point",LeftHand-0,sio,natural,,absent,-0.21821051753684012,,,,0.005455262938421003,,,1.3666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-0,arc,natural,,correct,0.5819212927319798,,,,,0.14749462703283953,0.004655370341855839,1.3666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-0,sio,viteza_constanta,absent,absent,0.23699578295268003,,,,-0.005924894573817001,,,1.3666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-0,sio,easing_inversat,wrong,wrong,1.9057098789683653,,,,-0.04764274697420914,,,1.3666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-0,arc,drum_drept,absent,absent,0.006808873909887893,,,,,0.00025270274316792503,5.4470991279103146e-05,1.3666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-0,arc,drum_zigzag,wrong,wrong,3.216806993229796,,,,,0.15342480700053449,0.025734455945838366,1.3666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-1,sio,natural,,correct,-1.3047031949189303,,,,0.03261757987297326,,,0.9
+mana,14_25,"direct traffic, wave, point",LeftHand-1,arc,natural,,wrong,2.5514979186777804,,,,,0.3306872328721267,0.020411983349422243,0.9
+mana,14_25,"direct traffic, wave, point",LeftHand-1,sio,viteza_constanta,absent,absent,-0.2878381017503793,,,,0.007195952543759484,,,0.9
+mana,14_25,"direct traffic, wave, point",LeftHand-1,sio,easing_inversat,wrong,wrong,1.8452514632221617,,,,-0.04613128658055404,,,0.9
+mana,14_25,"direct traffic, wave, point",LeftHand-1,arc,drum_drept,absent,absent,0.02136899078541787,,,,,0.0008779947470106506,0.00017095192628334297,0.9
+mana,14_25,"direct traffic, wave, point",LeftHand-1,arc,drum_zigzag,wrong,wrong,2.047744998981359,,,,,0.35044568796466785,0.016381959991850874,0.9
+mana,14_25,"direct traffic, wave, point",LeftHand-2,sio,natural,,absent,-0.40930535488141184,,,,0.010232633872035296,,,1.1666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-2,arc,natural,,wrong,14.721414972882668,,,,,0.5961823312706878,0.11777131978306135,1.1666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-2,sio,viteza_constanta,absent,absent,-0.3218322827291323,,,,0.008045807068228307,,,1.1666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-2,sio,easing_inversat,wrong,wrong,1.3695593733041578,,,,-0.034238984332603944,,,1.1666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-2,arc,drum_drept,absent,absent,9.149294595854439e-32,,,,,2.1317013731489586e-33,7.319435676683552e-34,1.1666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-2,arc,drum_zigzag,wrong,wrong,14.739485915582387,,,,,0.5945807075380866,0.1179158873246591,1.1666666666666667
+mana,14_25,"direct traffic, wave, point",LeftHand-3,sio,natural,,correct,-1.7248683897740924,,,,0.04312170974435231,,,0.8333333333333334
+mana,14_25,"direct traffic, wave, point",LeftHand-3,arc,natural,,wrong,1.6329053219620955,,,,,0.3727379395389415,0.013063242575696764,0.8333333333333334
+mana,14_25,"direct traffic, wave, point",LeftHand-3,sio,viteza_constanta,absent,absent,-0.2750065997996484,,,,0.0068751649949912105,,,0.8333333333333334
+mana,14_25,"direct traffic, wave, point",LeftHand-3,sio,easing_inversat,wrong,absent,0.9811557847741997,,,,-0.024528894619354993,,,0.8333333333333334
+mana,14_25,"direct traffic, wave, point",LeftHand-3,arc,drum_drept,absent,absent,7.040014480803671e-31,,,,,4.064855985594735e-33,5.6320115846429366e-33,0.8333333333333334
+mana,14_25,"direct traffic, wave, point",LeftHand-3,arc,drum_zigzag,wrong,wrong,2.2894601999752338,,,,,0.37926467620220344,0.01831568159980187,0.8333333333333334
+mana,14_26,"direct traffic, wave, point",RightHand-0,sio,natural,,absent,-0.011611402264588705,,,,0.0002902850566147176,,,0.8
+mana,14_26,"direct traffic, wave, point",RightHand-0,arc,natural,,wrong,6.813441563649564,,,,,0.2219007181583667,0.054507532509196516,0.8
+mana,14_26,"direct traffic, wave, point",RightHand-0,sio,viteza_constanta,absent,correct,-1.3683180712656553,,,,0.034207951781641384,,,0.8
+mana,14_26,"direct traffic, wave, point",RightHand-0,sio,easing_inversat,wrong,absent,0.5872352551574023,,,,-0.014680881378935057,,,0.8
+mana,14_26,"direct traffic, wave, point",RightHand-0,arc,drum_drept,absent,absent,0.060671950016119344,,,,,0.001964421930925449,0.00048537560012895474,0.8
+mana,14_26,"direct traffic, wave, point",RightHand-0,arc,drum_zigzag,wrong,wrong,6.704374516828267,,,,,0.23037945578690963,0.053634996134626134,0.8
+mana,14_26,"direct traffic, wave, point",LeftHand-0,sio,natural,,absent,-0.20435399010154287,,,,0.005108849752538572,,,1.1666666666666667
+mana,14_26,"direct traffic, wave, point",LeftHand-0,arc,natural,,correct,0.5260915388941814,,,,,0.3100252646016746,0.004208732311153451,1.1666666666666667
+mana,14_26,"direct traffic, wave, point",LeftHand-0,sio,viteza_constanta,absent,correct,-1.519783874393766,,,,0.03799459685984415,,,1.1666666666666667
+mana,14_26,"direct traffic, wave, point",LeftHand-0,sio,easing_inversat,wrong,absent,0.571515020084656,,,,-0.014287875502116403,,,1.1666666666666667
+mana,14_26,"direct traffic, wave, point",LeftHand-0,arc,drum_drept,absent,absent,0.21225359828426477,,,,,0.007664184213709833,0.0016980287862741182,1.1666666666666667
+mana,14_26,"direct traffic, wave, point",LeftHand-0,arc,drum_zigzag,wrong,wrong,2.9103351774880366,,,,,0.30732140286423015,0.023282681419904295,1.1666666666666667
+mana,14_26,"direct traffic, wave, point",LeftHand-1,sio,natural,,absent,-0.5211117093772735,,,,0.013027792734431836,,,0.8
+mana,14_26,"direct traffic, wave, point",LeftHand-1,arc,natural,,wrong,2.5833283585853417,,,,,0.1758050402020809,0.020666626868682734,0.8
+mana,14_26,"direct traffic, wave, point",LeftHand-1,sio,viteza_constanta,absent,absent,0.2821365017735523,,,,-0.007053412544338809,,,0.8
+mana,14_26,"direct traffic, wave, point",LeftHand-1,sio,easing_inversat,wrong,wrong,2.0482435250205073,,,,-0.05120608812551269,,,0.8
+mana,14_26,"direct traffic, wave, point",LeftHand-1,arc,drum_drept,absent,absent,0.3895251786360642,,,,,0.01830189419519792,0.0031162014290885133,0.8
+mana,14_26,"direct traffic, wave, point",LeftHand-1,arc,drum_zigzag,wrong,wrong,3.4395301038324395,,,,,0.1295261346785521,0.027516240830659518,0.8
+mana,15_06,"lean forward, reach for",RightHand-0,sio,natural,,correct,-2.87939869356056,,,,0.07198496733901401,,,0.8666666666666667
+mana,15_06,"lean forward, reach for",RightHand-0,arc,natural,,correct,0.8956347393785011,,,,,0.07310161574411671,0.007165077915028009,0.8666666666666667
+mana,15_06,"lean forward, reach for",RightHand-0,sio,viteza_constanta,absent,absent,0.5554963112503652,,,,-0.013887407781259131,,,0.8666666666666667
+mana,15_06,"lean forward, reach for",RightHand-0,sio,easing_inversat,wrong,wrong,1.7925390340002774,,,,-0.04481347585000694,,,0.8666666666666667
+mana,15_06,"lean forward, reach for",RightHand-0,arc,drum_drept,absent,absent,0.011149538951593789,,,,,0.000488673423067698,8.919631161275031e-05,0.8666666666666667
+mana,15_06,"lean forward, reach for",RightHand-0,arc,drum_zigzag,wrong,wrong,1.7569128684303361,,,,,0.06064054128283124,0.014055302947442689,0.8666666666666667
+mana,15_06,"lean forward, reach for",RightHand-1,sio,natural,,correct,-1.8969862310964913,,,,0.04742465577741228,,,0.8
+mana,15_06,"lean forward, reach for",RightHand-1,arc,natural,,absent,0.24336592733348453,,,,,0.014203598893404171,0.0019469274186678762,0.8
+mana,15_06,"lean forward, reach for",RightHand-1,sio,viteza_constanta,absent,absent,0.49139987153859005,,,,-0.012284996788464751,,,0.8
+mana,15_06,"lean forward, reach for",RightHand-1,sio,easing_inversat,wrong,wrong,2.285375861893764,,,,-0.057134396547344105,,,0.8
+mana,15_06,"lean forward, reach for",RightHand-1,arc,drum_drept,absent,absent,0.01670773696585575,,,,,0.0006403925954200361,0.000133661895726846,0.8
+mana,15_06,"lean forward, reach for",RightHand-1,arc,drum_zigzag,wrong,wrong,2.053767648577818,,,,,0.021293754969737115,0.016430141188622543,0.8
+mana,15_06,"lean forward, reach for",RightHand-2,sio,natural,,correct,-2.324786766606575,,,,0.05811966916516438,,,0.8666666666666667
+mana,15_06,"lean forward, reach for",RightHand-2,arc,natural,,correct,0.24808466567488607,,,,,0.10764685423003482,0.0019846773253990885,0.8666666666666667
+mana,15_06,"lean forward, reach for",RightHand-2,sio,viteza_constanta,absent,absent,0.29928118712630625,,,,-0.007482029678157656,,,0.8666666666666667
+mana,15_06,"lean forward, reach for",RightHand-2,sio,easing_inversat,wrong,wrong,2.247756630283111,,,,-0.05619391575707777,,,0.8666666666666667
+mana,15_06,"lean forward, reach for",RightHand-2,arc,drum_drept,absent,absent,0.024373249858154016,,,,,0.001060421676793695,0.00019498599886523212,0.8666666666666667
+mana,15_06,"lean forward, reach for",RightHand-2,arc,drum_zigzag,wrong,wrong,2.0351766383656154,,,,,0.10405468893383299,0.016281413106924922,0.8666666666666667
+mana,15_06,"lean forward, reach for",LeftHand-0,sio,natural,,correct,-2.3467655479071725,,,,0.05866913869767931,,,1.1
+mana,15_06,"lean forward, reach for",LeftHand-0,arc,natural,,correct,0.7992155570675638,,,,,0.10115373570889355,0.00639372445654051,1.1
+mana,15_06,"lean forward, reach for",LeftHand-0,sio,viteza_constanta,absent,absent,-0.278809617945355,,,,0.006970240448633876,,,1.1
+mana,15_06,"lean forward, reach for",LeftHand-0,sio,easing_inversat,wrong,wrong,1.5879441017412317,,,,-0.039698602543530796,,,1.1
+mana,15_06,"lean forward, reach for",LeftHand-0,arc,drum_drept,absent,absent,0.015652609165326802,,,,,0.0004909246472460511,0.00012522087332261442,1.1
+mana,15_06,"lean forward, reach for",LeftHand-0,arc,drum_zigzag,wrong,wrong,3.023242282417435,,,,,0.10711845960771346,0.02418593825933948,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-0,sio,natural,,correct,-3.2976235368244566,,,,0.08244058842061142,,,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-0,arc,natural,,correct,0.8630331027737249,,,,,0.054569809576614156,0.006904264822189799,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-0,sio,viteza_constanta,absent,absent,0.5507266803658025,,,,-0.013768167009145064,,,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-0,sio,easing_inversat,wrong,wrong,1.6998333401793968,,,,-0.04249583350448492,,,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-0,arc,drum_drept,absent,absent,0.022194626611246878,,,,,0.0007724593212805591,0.00017755701288997504,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-0,arc,drum_zigzag,wrong,wrong,1.4805010192698969,,,,,0.03739550048561905,0.011844008154159175,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-1,sio,natural,,correct,-2.6898439019551943,,,,0.06724609754887986,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-1,arc,natural,,correct,0.4462682231645176,,,,,0.08779962881172197,0.003570145785316141,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-1,sio,viteza_constanta,absent,absent,-0.14719929239593282,,,,0.0036799823098983206,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-1,sio,easing_inversat,wrong,wrong,1.97386304364997,,,,-0.049346576091249254,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-1,arc,drum_drept,absent,absent,0.012348365336934298,,,,,0.00033339115688044976,9.878692269547439e-05,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-1,arc,drum_zigzag,wrong,wrong,1.7461744124844782,,,,,0.09034537429218062,0.013969395299875826,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-2,sio,natural,,correct,-3.092426780317724,,,,0.0773106695079431,,,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-2,arc,natural,,correct,0.22884469175525757,,,,,0.13601574468426122,0.0018307575340420605,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-2,sio,viteza_constanta,absent,absent,-0.051128265736288536,,,,0.0012782066434072134,,,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-2,sio,easing_inversat,wrong,wrong,1.8376676295998775,,,,-0.04594169073999694,,,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-2,arc,drum_drept,absent,absent,0.00601074961361496,,,,,0.00018319040745272665,4.8085996908919684e-05,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-2,arc,drum_zigzag,wrong,wrong,2.712944012528121,,,,,0.13388513103186664,0.021703552100224968,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-3,sio,natural,,correct,-3.0047496563233764,,,,0.07511874140808442,,,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-3,arc,natural,,correct,0.2636563410062828,,,,,0.08900531697350665,0.0021092507280502625,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-3,sio,viteza_constanta,absent,absent,-0.016022900470242102,,,,0.00040057251175605255,,,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-3,sio,easing_inversat,wrong,wrong,2.362351575218538,,,,-0.05905878938046345,,,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-3,arc,drum_drept,absent,absent,0.028027320412704188,,,,,0.0011398927714346072,0.00022421856330163352,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-3,arc,drum_zigzag,wrong,wrong,2.783330194243645,,,,,0.08994240085710788,0.02226664155394916,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-4,sio,natural,,correct,-3.6157414304042326,,,,0.09039353576010582,,,1.3333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-4,arc,natural,,correct,0.3848832292623513,,,,,0.10958387227972909,0.0030790658340988106,1.3333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-4,sio,viteza_constanta,absent,absent,0.3188606834451507,,,,-0.007971517086128768,,,1.3333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-4,sio,easing_inversat,wrong,wrong,2.197010357830159,,,,-0.05492525894575397,,,1.3333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-4,arc,drum_drept,absent,absent,0.018254939403645733,,,,,0.0005852970658629431,0.00014603951522916585,1.3333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-4,arc,drum_zigzag,wrong,wrong,2.938938490623961,,,,,0.11489577468895183,0.02351150792499169,1.3333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-5,sio,natural,,correct,-2.6123840972252124,,,,0.06530960243063032,,,0.7333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-5,arc,natural,,correct,0.17950782428735856,,,,,0.11911673856780837,0.0014360625942988685,0.7333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-5,sio,viteza_constanta,absent,absent,-0.13576999100364084,,,,0.003394249775091021,,,0.7333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-5,sio,easing_inversat,wrong,wrong,1.4182699944728165,,,,-0.035456749861820416,,,0.7333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-5,arc,drum_drept,absent,absent,0.0321210602843593,,,,,0.0012119227232270944,0.0002569684822748744,0.7333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-5,arc,drum_zigzag,wrong,wrong,1.755842866648401,,,,,0.12011512324592198,0.014046742933187207,0.7333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-6,sio,natural,,correct,-2.3179774150159043,,,,0.05794943537539761,,,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-6,arc,natural,,correct,0.45757858820885,,,,,0.07996061815190014,0.0036606287056708,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-6,sio,viteza_constanta,absent,absent,0.15036037607232725,,,,-0.003759009401808181,,,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-6,sio,easing_inversat,wrong,wrong,2.0336130621241977,,,,-0.05084032655310495,,,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-6,arc,drum_drept,absent,absent,0.024109973226178548,,,,,0.000999511355121251,0.0001928797858094284,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-6,arc,drum_zigzag,wrong,wrong,2.38374063030633,,,,,0.07925847655120949,0.01906992504245064,1.1
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-7,sio,natural,,correct,-1.685165123834006,,,,0.04212912809585015,,,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-7,arc,natural,,wrong,1.991586854811852,,,,,0.0777244338864262,0.015932694838494816,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-7,sio,viteza_constanta,absent,absent,0.19384986088775175,,,,-0.004846246522193794,,,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-7,sio,easing_inversat,wrong,wrong,2.181848117994456,,,,-0.05454620294986141,,,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-7,arc,drum_drept,absent,absent,0.008047611494480134,,,,,0.0002982331578636367,6.438089195584107e-05,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-7,arc,drum_zigzag,wrong,wrong,2.9613539582716104,,,,,0.08749934755386496,0.023690831666172883,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-8,sio,natural,,correct,-2.3242990949140188,,,,0.05810747737285048,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-8,arc,natural,,wrong,1.13593288774905,,,,,0.06760031403331396,0.0090874631019924,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-8,sio,viteza_constanta,absent,absent,0.5233629214439875,,,,-0.01308407303609969,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-8,sio,easing_inversat,wrong,wrong,2.1957202103882234,,,,-0.05489300525970559,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-8,arc,drum_drept,absent,absent,0.048144297973929155,,,,,0.0020049650337032755,0.0003851543837914332,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-8,arc,drum_zigzag,wrong,wrong,2.484344791015195,,,,,0.0703405090119057,0.019874758328121557,0.8
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-9,sio,natural,,correct,-1.3508815799005407,,,,0.03377203949751352,,,1.2
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-9,arc,natural,,wrong,1.6911621164958062,,,,,0.11807042659725932,0.01352929693196645,1.2
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-9,sio,viteza_constanta,absent,absent,0.3493800517808233,,,,-0.008734501294520584,,,1.2
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-9,sio,easing_inversat,wrong,wrong,2.0843806092317054,,,,-0.052109515230792644,,,1.2
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-9,arc,drum_drept,absent,absent,1.1417601786967212e-16,,,,,1.3137111755524624e-18,9.13408142957377e-19,1.2
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-9,arc,drum_zigzag,wrong,wrong,3.6609126156770184,,,,,0.12192936300642881,0.02928730092541615,1.2
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-10,sio,natural,,correct,-3.0166600997666815,,,,0.07541650249416704,,,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-10,arc,natural,,wrong,1.1235598722718252,,,,,0.026431423472609336,0.008988478978174601,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-10,sio,viteza_constanta,absent,absent,0.18381954964447347,,,,-0.004595488741111837,,,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-10,sio,easing_inversat,wrong,wrong,1.9832560401595172,,,,-0.04958140100398793,,,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-10,arc,drum_drept,absent,absent,0.007951647357621872,,,,,0.000395839400431264,6.361317886097498e-05,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-10,arc,drum_zigzag,wrong,wrong,2.07085225082393,,,,,0.028438051329899964,0.01656681800659144,0.8333333333333334
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-11,sio,natural,,correct,-1.6224070069168717,,,,0.04056017517292179,,,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-11,arc,natural,,correct,0.0587106067993409,,,,,0.082543759042832,0.00046968485439472717,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-11,sio,viteza_constanta,absent,absent,0.13506434467496803,,,,-0.0033766086168742007,,,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-11,sio,easing_inversat,wrong,wrong,1.7950267800759157,,,,-0.04487566950189789,,,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-11,arc,drum_drept,absent,absent,0.009780971250646362,,,,,0.0003884588006930234,7.82477700051709e-05,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",RightHand-11,arc,drum_zigzag,wrong,wrong,2.5966496410492073,,,,,0.08349366943300227,0.020773197128393657,0.9333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-0,sio,natural,,correct,-2.8716076189495436,,,,0.0717901904737386,,,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-0,arc,natural,,correct,0.1793142879242868,,,,,0.11296436394893185,0.0014345143033942945,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-0,sio,viteza_constanta,absent,absent,0.3754576415821295,,,,-0.009386441039553238,,,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-0,sio,easing_inversat,wrong,wrong,1.890630529866043,,,,-0.04726576324665108,,,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-0,arc,drum_drept,absent,absent,0.01644721049579205,,,,,0.0005298811166320075,0.0001315776839663364,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-0,arc,drum_zigzag,wrong,wrong,2.0907419066876356,,,,,0.11564799368099188,0.016725935253501086,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-1,sio,natural,,correct,-2.516494001627677,,,,0.06291235004069193,,,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-1,arc,natural,,correct,0.4587982374759943,,,,,0.10439779075556178,0.0036703858998079547,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-1,sio,viteza_constanta,absent,absent,-0.022300074243404577,,,,0.0005575018560851144,,,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-1,sio,easing_inversat,wrong,wrong,1.3885773974336817,,,,-0.034714434935842045,,,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-1,arc,drum_drept,absent,absent,0.015218529898157501,,,,,0.00043530740891414854,0.00012174823918526002,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-1,arc,drum_zigzag,wrong,wrong,2.1864528114051476,,,,,0.10821743176860149,0.01749162249124118,0.7666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-2,sio,natural,,correct,-1.8407251054335285,,,,0.046018127635838214,,,1.1666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-2,arc,natural,,wrong,1.7318126328228518,,,,,0.10694770851235376,0.013854501062582814,1.1666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-2,sio,viteza_constanta,absent,absent,0.40210842707056743,,,,-0.010052710676764186,,,1.1666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-2,sio,easing_inversat,wrong,wrong,2.361010200026649,,,,-0.05902525500066623,,,1.1666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-2,arc,drum_drept,absent,absent,0.016064826500681,,,,,0.0007186206143899806,0.00012851861200544802,1.1666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-2,arc,drum_zigzag,wrong,wrong,2.8281042268700576,,,,,0.11879091166977394,0.02262483381496046,1.1666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-3,sio,natural,,correct,-2.5989248665403624,,,,0.06497312166350906,,,0.9
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-3,arc,natural,,correct,0.7005765386953271,,,,,0.1356844886592287,0.005604612309562617,0.9
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-3,sio,viteza_constanta,absent,absent,0.4230231875397489,,,,-0.010575579688493722,,,0.9
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-3,sio,easing_inversat,wrong,wrong,1.8059831984449426,,,,-0.045149579961123565,,,0.9
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-3,arc,drum_drept,absent,absent,0.021473551100705545,,,,,0.0008158568058689248,0.00017178840880564437,0.9
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-3,arc,drum_zigzag,wrong,wrong,1.7525920417240175,,,,,0.1284297022481057,0.01402073633379214,0.9
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-4,sio,natural,,correct,-2.5559386616352766,,,,0.06389846654088192,,,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-4,arc,natural,,correct,0.18883270873898683,,,,,0.09795116813598757,0.0015106616699118948,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-4,sio,viteza_constanta,absent,absent,0.4403052033927822,,,,-0.011007630084819555,,,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-4,sio,easing_inversat,wrong,wrong,2.3688770581473375,,,,-0.05922192645368344,,,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-4,arc,drum_drept,absent,absent,0.6651704114307883,,,,,0.022398961210171764,0.005321363291446306,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-4,arc,drum_zigzag,wrong,wrong,2.885830280795701,,,,,0.10835958491500475,0.023086642246365606,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-5,sio,natural,,correct,-2.4962771605940497,,,,0.062406929014851245,,,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-5,arc,natural,,correct,0.47294348593778995,,,,,0.13917065938791168,0.00378354788750232,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-5,sio,viteza_constanta,absent,absent,0.12721813071690957,,,,-0.0031804532679227393,,,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-5,sio,easing_inversat,wrong,wrong,2.5177955068148075,,,,-0.0629448876703702,,,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-5,arc,drum_drept,absent,absent,0.015090664613930169,,,,,0.0003832451727673119,0.00012072531691144135,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-5,arc,drum_zigzag,wrong,wrong,2.6466102553017667,,,,,0.14087123029780088,0.021172882042414135,0.8666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-6,sio,natural,,correct,-3.279741903674227,,,,0.08199354759185568,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-6,arc,natural,,correct,0.7899679947275292,,,,,0.04943821058635778,0.006319743957820234,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-6,sio,viteza_constanta,absent,absent,0.3423905731995086,,,,-0.008559764329987715,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-6,sio,easing_inversat,wrong,wrong,2.1281576002374667,,,,-0.053203940005936666,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-6,arc,drum_drept,absent,absent,0.008450591313632601,,,,,0.00027665503776317426,6.76047305090608e-05,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-6,arc,drum_zigzag,wrong,wrong,1.5979588430340148,,,,,0.04852744967550816,0.012783670744272118,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-7,sio,natural,,correct,-2.3402574911033946,,,,0.05850643727758487,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-7,arc,natural,,correct,0.25538936639075926,,,,,0.12052972223636307,0.002043114931126074,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-7,sio,viteza_constanta,absent,absent,0.24917629899621083,,,,-0.006229407474905271,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-7,sio,easing_inversat,wrong,wrong,2.0115022234953317,,,,-0.0502875555873833,,,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-7,arc,drum_drept,absent,absent,0.01722940652893673,,,,,0.0006331541907270607,0.00013783525223149385,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-7,arc,drum_zigzag,wrong,wrong,1.963644793775679,,,,,0.12111933361714781,0.01570915835020543,0.8
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-8,sio,natural,,correct,-2.5408872705822803,,,,0.06352218176455701,,,0.9666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-8,arc,natural,,correct,0.49412814629011664,,,,,0.11393638775866559,0.003953025170320933,0.9666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-8,sio,viteza_constanta,absent,absent,0.014126764173489903,,,,-0.0003531691043372476,,,0.9666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-8,sio,easing_inversat,wrong,wrong,2.0600302373467114,,,,-0.051500755933667784,,,0.9666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-8,arc,drum_drept,absent,absent,0.010119116731826583,,,,,0.0004028080850843901,8.095293385461266e-05,0.9666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-8,arc,drum_zigzag,wrong,wrong,2.5633568402072267,,,,,0.11817703673765576,0.020506854721657815,0.9666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-9,sio,natural,,correct,-2.8760777037483742,,,,0.07190194259370936,,,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-9,arc,natural,,wrong,1.2165718161355887,,,,,0.16122466216146542,0.00973257452908471,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-9,sio,viteza_constanta,absent,absent,0.24661685651802573,,,,-0.006165421412950643,,,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-9,sio,easing_inversat,wrong,wrong,1.6505869196560257,,,,-0.041264672991400644,,,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-9,arc,drum_drept,absent,absent,0.010076219348371617,,,,,0.0003828001748446731,8.060975478697294e-05,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-9,arc,drum_zigzag,wrong,wrong,3.0563323286750257,,,,,0.1661079285279898,0.024450658629400206,1.1333333333333333
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-10,sio,natural,,correct,-2.039702512959873,,,,0.05099256282399683,,,0.9666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-10,arc,natural,,correct,0.33221585562569295,,,,,0.09076633716491564,0.0026577268450055434,0.9666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-10,sio,viteza_constanta,absent,absent,0.17729671228984917,,,,-0.004432417807246229,,,0.9666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-10,sio,easing_inversat,wrong,wrong,2.570459801018883,,,,-0.06426149502547207,,,0.9666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-10,arc,drum_drept,absent,absent,0.0028908823398240556,,,,,4.333495440716202e-05,2.3127058718592445e-05,0.9666666666666667
+mana,15_07,"lean forward, tiptoe, reach for",LeftHand-10,arc,drum_zigzag,wrong,wrong,2.7033227247697793,,,,,0.09033625988786811,0.021626581798158236,0.9666666666666667
