@@ -1,0 +1,461 @@
+participant,experienta,cod,nota,eticheta,principiu,conditie,parametri,verdict_metrica,problema,durata_s
+0,Nu,S01,4,wrong,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+0,Nu,S02,4,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+0,Nu,S03,3,absent,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+0,Nu,S04,3,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+0,Nu,S05,2,wrong,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+0,Nu,S06,4,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+0,Nu,S07,4,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+0,Nu,S08,4,correct,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+0,Nu,S09,4,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+0,Nu,S10,3,correct,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+0,Nu,S11,2,wrong,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+0,Nu,S12,2,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+0,Nu,S13,2,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+0,Nu,S14,3,absent,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+0,Nu,S15,4,correct,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+0,Nu,S16,3,absent,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+0,Nu,S17,4,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+0,Nu,S18,2,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+0,Nu,S19,4,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+0,Nu,S20,4,correct,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+1,Nu,S01,4,correct,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+1,Nu,S02,3,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+1,Nu,S03,3,correct,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+1,Nu,S04,4,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+1,Nu,S05,4,wrong,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+1,Nu,S06,3,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+1,Nu,S07,4,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+1,Nu,S08,3,absent,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+1,Nu,S09,4,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+1,Nu,S10,2,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+1,Nu,S11,1,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+1,Nu,S12,1,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+1,Nu,S13,1,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+1,Nu,S14,3,exaggerated,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+1,Nu,S15,2,wrong,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+1,Nu,S16,2,wrong,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+1,Nu,S17,3,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+1,Nu,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+1,Nu,S19,1,wrong,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+1,Nu,S20,4,wrong,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+2,Nu,S01,4,correct,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+2,Nu,S02,2,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+2,Nu,S03,3,wrong,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+2,Nu,S04,4,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+2,Nu,S05,3,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+2,Nu,S06,3,absent,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+2,Nu,S07,3,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+2,Nu,S08,4,correct,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+2,Nu,S09,2,wrong,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+2,Nu,S10,4,correct,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+2,Nu,S11,4,correct,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+2,Nu,S12,4,correct,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+2,Nu,S13,4,correct,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+2,Nu,S14,2,absent,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+2,Nu,S15,4,correct,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+2,Nu,S16,2,wrong,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+2,Nu,S17,4,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+2,Nu,S18,1,wrong,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+2,Nu,S19,2,wrong,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+2,Nu,S20,1,absent,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+3,Nu,S01,4,correct,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+3,Nu,S02,5,correct,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+3,Nu,S03,3,exaggerated,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+3,Nu,S04,5,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+3,Nu,S05,3,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+3,Nu,S06,3,wrong,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+3,Nu,S07,3,exaggerated,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+3,Nu,S08,2,wrong,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+3,Nu,S09,5,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+3,Nu,S10,3,wrong,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+3,Nu,S11,2,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+3,Nu,S12,1,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+3,Nu,S13,1,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+3,Nu,S14,3,wrong,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+3,Nu,S15,3,absent,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+3,Nu,S16,3,wrong,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+3,Nu,S17,5,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+3,Nu,S18,2,wrong,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+3,Nu,S19,3,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+3,Nu,S20,2,wrong,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+4,Nu,S01,2,exaggerated,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+4,Nu,S02,1,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+4,Nu,S03,3,wrong,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+4,Nu,S04,4,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+4,Nu,S05,1,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+4,Nu,S06,3,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+4,Nu,S07,3,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+4,Nu,S08,2,exaggerated,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+4,Nu,S09,4,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+4,Nu,S10,3,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+4,Nu,S11,2,wrong,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+4,Nu,S12,2,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+4,Nu,S13,2,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+4,Nu,S14,3,absent,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+4,Nu,S15,4,absent,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+4,Nu,S16,3,wrong,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+4,Nu,S17,4,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+4,Nu,S18,2,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+4,Nu,S19,5,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+4,Nu,S20,3,absent,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+5,Nu,S01,4,correct,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+5,Nu,S02,1,wrong,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+5,Nu,S03,2,wrong,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+5,Nu,S04,3,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+5,Nu,S05,1,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+5,Nu,S06,2,wrong,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+5,Nu,S07,1,wrong,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+5,Nu,S08,2,wrong,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+5,Nu,S09,3,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+5,Nu,S10,3,correct,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+5,Nu,S11,2,wrong,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+5,Nu,S12,3,wrong,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+5,Nu,S13,4,correct,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+5,Nu,S14,1,exaggerated,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+5,Nu,S15,4,correct,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+5,Nu,S16,1,exaggerated,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+5,Nu,S17,1,absent,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+5,Nu,S18,1,wrong,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+5,Nu,S19,3,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+5,Nu,S20,1,absent,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+6,Nu,S01,3,exaggerated,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+6,Nu,S02,2,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+6,Nu,S03,3,absent,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+6,Nu,S04,4,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+6,Nu,S05,1,wrong,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+6,Nu,S06,3,absent,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+6,Nu,S07,4,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+6,Nu,S08,2,wrong,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+6,Nu,S09,3,wrong,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+6,Nu,S10,3,wrong,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+6,Nu,S11,3,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+6,Nu,S12,2,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+6,Nu,S13,3,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+6,Nu,S14,3,correct,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+6,Nu,S15,4,correct,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+6,Nu,S16,2,wrong,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+6,Nu,S17,4,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+6,Nu,S18,1,wrong,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+6,Nu,S19,4,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+6,Nu,S20,4,correct,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+7,Nu,S01,3,exaggerated,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+7,Nu,S02,4,correct,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+7,Nu,S03,4,correct,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+7,Nu,S04,5,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+7,Nu,S05,2,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+7,Nu,S06,2,absent,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+7,Nu,S07,1,wrong,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+7,Nu,S08,2,exaggerated,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+7,Nu,S09,3,exaggerated,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+7,Nu,S10,2,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+7,Nu,S11,2,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+7,Nu,S12,1,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+7,Nu,S13,1,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+7,Nu,S14,1,exaggerated,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+7,Nu,S15,2,absent,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+7,Nu,S16,1,exaggerated,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+7,Nu,S17,2,wrong,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+7,Nu,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+7,Nu,S19,3,absent,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+7,Nu,S20,2,wrong,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+8,Nu,S01,4,correct,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+8,Nu,S02,5,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+8,Nu,S03,5,correct,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+8,Nu,S04,3,wrong,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+8,Nu,S05,5,correct,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+8,Nu,S06,4,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+8,Nu,S07,4,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+8,Nu,S08,5,correct,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+8,Nu,S09,5,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+8,Nu,S10,2,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+8,Nu,S11,4,correct,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+8,Nu,S12,3,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+8,Nu,S13,4,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+8,Nu,S14,5,correct,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+8,Nu,S15,4,correct,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+8,Nu,S16,3,correct,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+8,Nu,S17,4,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+8,Nu,S18,3,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+8,Nu,S19,5,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+8,Nu,S20,4,correct,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+9,Nu,S01,2,absent,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+9,Nu,S02,3,correct,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+9,Nu,S03,3,correct,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+9,Nu,S04,4,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+9,Nu,S05,3,wrong,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+9,Nu,S06,3,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+9,Nu,S07,2,exaggerated,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+9,Nu,S08,3,exaggerated,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+9,Nu,S09,4,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+9,Nu,S10,3,correct,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+9,Nu,S11,4,exaggerated,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+9,Nu,S12,3,wrong,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+9,Nu,S13,4,wrong,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+9,Nu,S14,3,correct,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+9,Nu,S15,3,exaggerated,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+9,Nu,S16,3,correct,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+9,Nu,S17,5,exaggerated,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+9,Nu,S18,3,wrong,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+9,Nu,S19,5,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+9,Nu,S20,5,correct,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+10,Da,S01,2,exaggerated,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+10,Da,S02,2,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+10,Da,S03,4,correct,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+10,Da,S04,4,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+10,Da,S05,3,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+10,Da,S06,2,absent,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+10,Da,S07,2,absent,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+10,Da,S08,5,correct,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+10,Da,S09,3,exaggerated,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+10,Da,S10,3,correct,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+10,Da,S11,2,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+10,Da,S12,2,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+10,Da,S13,1,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+10,Da,S14,1,absent,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+10,Da,S15,2,wrong,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+10,Da,S16,2,wrong,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+10,Da,S17,1,absent,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+10,Da,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+10,Da,S19,4,wrong,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+10,Da,S20,1,wrong,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+11,Nu,S01,1,wrong,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+11,Nu,S02,1,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+11,Nu,S03,3,correct,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+11,Nu,S04,4,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+11,Nu,S05,4,correct,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+11,Nu,S06,3,absent,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+11,Nu,S07,4,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+11,Nu,S08,4,correct,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+11,Nu,S09,3,absent,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+11,Nu,S10,2,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+11,Nu,S11,3,wrong,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+11,Nu,S12,2,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+11,Nu,S13,2,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+11,Nu,S14,2,absent,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+11,Nu,S15,2,absent,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+11,Nu,S16,3,absent,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+11,Nu,S17,3,absent,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+11,Nu,S18,1,wrong,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+11,Nu,S19,2,absent,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+11,Nu,S20,2,absent,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+12,Nu,S01,3,absent,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+12,Nu,S02,4,wrong,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+12,Nu,S03,4,correct,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+12,Nu,S04,5,exaggerated,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+12,Nu,S05,4,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+12,Nu,S06,5,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+12,Nu,S07,4,wrong,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+12,Nu,S08,4,exaggerated,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+12,Nu,S09,5,exaggerated,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+12,Nu,S10,5,correct,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+12,Nu,S11,1,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+12,Nu,S12,1,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+12,Nu,S13,2,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+12,Nu,S14,5,correct,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+12,Nu,S15,3,absent,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+12,Nu,S16,5,correct,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+12,Nu,S17,5,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+12,Nu,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+12,Nu,S19,5,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+12,Nu,S20,2,wrong,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+13,Nu,S01,2,wrong,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+13,Nu,S02,4,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+13,Nu,S03,5,correct,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+13,Nu,S04,5,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+13,Nu,S05,1,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+13,Nu,S06,5,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+13,Nu,S07,5,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+13,Nu,S08,3,exaggerated,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+13,Nu,S09,3,absent,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+13,Nu,S10,2,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+13,Nu,S11,2,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+13,Nu,S12,3,wrong,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+13,Nu,S13,3,wrong,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+13,Nu,S14,5,correct,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+13,Nu,S15,4,absent,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+13,Nu,S16,5,correct,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+13,Nu,S17,5,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+13,Nu,S18,1,wrong,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+13,Nu,S19,5,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+13,Nu,S20,4,wrong,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+14,Nu,S01,3,wrong,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+14,Nu,S02,5,correct,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+14,Nu,S03,3,wrong,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+14,Nu,S04,4,absent,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+14,Nu,S05,1,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+14,Nu,S06,5,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+14,Nu,S07,3,exaggerated,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+14,Nu,S08,3,wrong,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+14,Nu,S09,1,absent,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+14,Nu,S10,3,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+14,Nu,S11,5,correct,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+14,Nu,S12,1,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+14,Nu,S13,2,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+14,Nu,S14,1,exaggerated,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+14,Nu,S15,3,absent,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+14,Nu,S16,1,exaggerated,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+14,Nu,S17,5,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+14,Nu,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+14,Nu,S19,5,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+14,Nu,S20,3,absent,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+15,Nu,S01,3,exaggerated,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+15,Nu,S02,1,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+15,Nu,S03,4,correct,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+15,Nu,S04,5,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+15,Nu,S05,1,wrong,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+15,Nu,S06,4,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+15,Nu,S07,5,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+15,Nu,S08,3,wrong,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+15,Nu,S09,5,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+15,Nu,S10,2,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+15,Nu,S11,1,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+15,Nu,S12,1,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+15,Nu,S13,2,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+15,Nu,S14,3,absent,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+15,Nu,S15,3,absent,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+15,Nu,S16,4,correct,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+15,Nu,S17,4,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+15,Nu,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+15,Nu,S19,5,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+15,Nu,S20,4,correct,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+16,Nu,S01,2,absent,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+16,Nu,S02,4,correct,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+16,Nu,S03,3,wrong,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+16,Nu,S04,5,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+16,Nu,S05,3,absent,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+16,Nu,S06,4,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+16,Nu,S07,3,wrong,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+16,Nu,S08,3,exaggerated,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+16,Nu,S09,2,absent,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+16,Nu,S10,2,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+16,Nu,S11,2,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+16,Nu,S12,3,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+16,Nu,S13,3,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+16,Nu,S14,3,correct,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+16,Nu,S15,2,absent,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+16,Nu,S16,2,exaggerated,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+16,Nu,S17,4,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+16,Nu,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+16,Nu,S19,4,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+16,Nu,S20,3,absent,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+17,Nu,S01,3,absent,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+17,Nu,S02,4,correct,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+17,Nu,S03,2,absent,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+17,Nu,S04,3,absent,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+17,Nu,S05,2,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+17,Nu,S06,4,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+17,Nu,S07,4,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+17,Nu,S08,3,absent,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+17,Nu,S09,2,wrong,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+17,Nu,S10,1,wrong,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+17,Nu,S11,5,correct,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+17,Nu,S12,1,exaggerated,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+17,Nu,S13,1,exaggerated,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+17,Nu,S14,4,correct,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+17,Nu,S15,1,wrong,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+17,Nu,S16,2,absent,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+17,Nu,S17,3,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+17,Nu,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+17,Nu,S19,3,absent,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+17,Nu,S20,3,correct,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+18,Nu,S01,3,exaggerated,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+18,Nu,S02,1,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+18,Nu,S03,1,absent,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+18,Nu,S04,2,wrong,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+18,Nu,S05,1,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+18,Nu,S06,1,absent,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+18,Nu,S07,1,exaggerated,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+18,Nu,S08,2,exaggerated,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+18,Nu,S09,3,exaggerated,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+18,Nu,S10,3,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+18,Nu,S11,2,wrong,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+18,Nu,S12,2,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+18,Nu,S13,2,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+18,Nu,S14,2,absent,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+18,Nu,S15,4,correct,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+18,Nu,S16,2,exaggerated,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+18,Nu,S17,4,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+18,Nu,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+18,Nu,S19,2,wrong,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+18,Nu,S20,1,absent,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+19,Nu,S01,2,wrong,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+19,Nu,S02,5,correct,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+19,Nu,S03,1,absent,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+19,Nu,S04,1,wrong,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+19,Nu,S05,1,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+19,Nu,S06,5,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+19,Nu,S07,4,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+19,Nu,S08,2,exaggerated,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+19,Nu,S09,4,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+19,Nu,S10,1,wrong,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+19,Nu,S11,1,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+19,Nu,S12,1,wrong,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+19,Nu,S13,1,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+19,Nu,S14,1,exaggerated,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+19,Nu,S15,3,correct,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+19,Nu,S16,3,wrong,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+19,Nu,S17,5,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+19,Nu,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+19,Nu,S19,3,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+19,Nu,S20,4,correct,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+20,Nu,S01,2,exaggerated,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+20,Nu,S02,4,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+20,Nu,S03,4,correct,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+20,Nu,S04,5,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+20,Nu,S05,4,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+20,Nu,S06,5,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+20,Nu,S07,4,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+20,Nu,S08,4,exaggerated,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+20,Nu,S09,4,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+20,Nu,S10,4,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+20,Nu,S11,1,exaggerated,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+20,Nu,S12,1,wrong,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+20,Nu,S13,3,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+20,Nu,S14,2,wrong,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+20,Nu,S15,3,absent,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+20,Nu,S16,1,wrong,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+20,Nu,S17,5,correct,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+20,Nu,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+20,Nu,S19,5,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+20,Nu,S20,4,correct,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+21,Nu,S01,4,correct,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+21,Nu,S02,2,absent,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+21,Nu,S03,3,absent,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+21,Nu,S04,4,absent,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+21,Nu,S05,2,wrong,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+21,Nu,S06,2,absent,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+21,Nu,S07,2,absent,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+21,Nu,S08,2,wrong,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+21,Nu,S09,4,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+21,Nu,S10,4,correct,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+21,Nu,S11,2,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+21,Nu,S12,2,absent,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+21,Nu,S13,2,absent,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+21,Nu,S14,1,exaggerated,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+21,Nu,S15,3,correct,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+21,Nu,S16,1,wrong,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+21,Nu,S17,2,absent,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+21,Nu,S18,1,exaggerated,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+21,Nu,S19,2,absent,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+21,Nu,S20,2,absent,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73
+22,Nu,S01,2,wrong,ss,wrong,"{""deform"": 0.3, ""volume_error"": 0.4}",wrong,3.9194,3.1
+22,Nu,S02,3,correct,sio,absent,"{""k"": 1}",absent,0.4618,1.73
+22,Nu,S03,3,correct,ft,absent,"{""mode"": ""rigid""}",absent,0.0,3.4
+22,Nu,S04,4,correct,ft,correct,"{""mode"": ""damped"", ""damping"": 0.3}",correct,0.0432,3.4
+22,Nu,S05,3,exaggerated,ft,exaggerated,"{""mode"": ""damped"", ""damping"": 0.15, ""gain"": 6}",exaggerated,0.4836,3.4
+22,Nu,S06,3,correct,arc,absent,"{""k"": 2, ""arc"": 0.0}",absent,0.0,1.73
+22,Nu,S07,3,correct,sio,correct,"{""k"": 4}",correct,-2.8111,1.73
+22,Nu,S08,3,wrong,ft,wrong,"{""mode"": ""undamped""}",wrong,1.5069,3.4
+22,Nu,S09,3,correct,ss,correct,"{""deform"": 0.25}",correct,0.0243,3.1
+22,Nu,S10,2,absent,ant,exaggerated,"{""anticipation"": 0.6}",exaggerated,0.0,2.4
+22,Nu,S11,2,absent,ss,absent,"{""deform"": 0.0}",absent,0.0,3.1
+22,Nu,S12,3,wrong,ant,wrong,"{""anticipation"": 0.2, ""direction_deg"": 180}",wrong,4.0,2.3
+22,Nu,S13,3,correct,ant,absent,"{""anticipation"": 0.0}",absent,0.0,2.27
+22,Nu,S14,2,absent,arc,exaggerated,"{""k"": 2, ""arc"": 0.8}",exaggerated,0.0469,1.73
+22,Nu,S15,3,correct,ant,correct,"{""anticipation"": 0.15}",correct,0.0,2.3
+22,Nu,S16,1,wrong,arc,wrong,"{""k"": 2, ""arc"": 0.15, ""zigzag"": 0.05}",wrong,1.9076,1.73
+22,Nu,S17,1,absent,arc,correct,"{""k"": 2, ""arc"": 0.2}",correct,0.0117,1.73
+22,Nu,S18,1,wrong,ss,exaggerated,"{""deform"": 0.8}",exaggerated,0.0193,3.1
+22,Nu,S19,3,correct,sio,correct,"{""k"": 2}",correct,-2.3186,1.73
+22,Nu,S20,3,correct,sio,wrong,"{""k"": 2, ""mode"": ""reversed""}",wrong,3.3945,1.73

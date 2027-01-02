@@ -1,0 +1,16 @@
+indicator,valoare
+participanti,23.0
+participanti_cu_experienta,1.0
+friedman_chi2,46.295154185022014
+friedman_p,4.908368844441822e-10
+acord_raspunsuri_metrica,0.44782608695652176
+acord_binom_p_vs_25,2.6592146085442694e-20
+acord_majoritate_metrica,0.55
+kappa_cohen_majoritate_metrica,0.39189189189189194
+kappa_fleiss_participanti,0.15017212468819055
+fidelitate_split_half_note,0.8758614164232298
+acord_raspunsuri_metrica_ant,0.34782608695652173
+acord_raspunsuri_metrica_arc,0.42391304347826086
+acord_raspunsuri_metrica_ft,0.4673913043478261
+acord_raspunsuri_metrica_sio,0.5108695652173914
+acord_raspunsuri_metrica_ss,0.4891304347826087

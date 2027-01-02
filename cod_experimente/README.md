@@ -18,6 +18,8 @@ conține doar generarea stimulilor, calculul metricilor și analiza rezultatelor
 | `experimente/youtube_statistici.py` | statisticile publice YouTube ale filmelor Blender (YouTube Data API v3) |
 | `experimente/analiza_filme.py` | E8: metricile pe clipuri din filmele Blender și comparația cu aprecierea publicului |
 | `experimente/genereaza_stimuli_formular.py` | generează cele 20 de GIF-uri pentru studiul perceptual (E3) și cheia lor |
+| `experimente/analiza_perceptual.py` | E3: analiza răspunsurilor din formular (note, acordul cu metricile, acordul între participanți) |
+| `studiu_perceptual/raspunsuri.csv` | răspunsurile anonime exportate din Google Forms |
 | `studiu_perceptual/formular.md` | textul formularului Google Forms folosit în E3 |
 
 Rulare (Python 3.10+):
@@ -74,3 +76,10 @@ Filmele Blender (E8):
    ```bash
    python experimente/analiza_filme.py
    ```
+
+Analiza studiului perceptual (E3), după ce răspunsurile sunt salvate în
+`studiu_perceptual/raspunsuri.csv`:
+
+```bash
+python experimente/analiza_perceptual.py
+```
