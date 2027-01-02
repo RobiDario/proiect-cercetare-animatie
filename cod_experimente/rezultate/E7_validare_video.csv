@@ -1,0 +1,217 @@
+principiu,asteptat,parametri,seed,camera_mobila,compensare,verdict_exact,verdict_video,cadre_pierdute
+ant,correct,{'anticipation': 0.08},0,False,True,correct,correct,0
+ant,correct,{'anticipation': 0.08},0,True,False,correct,wrong,0
+ant,correct,{'anticipation': 0.08},0,True,True,correct,correct,0
+ant,correct,{'anticipation': 0.08},1,False,True,correct,correct,0
+ant,correct,{'anticipation': 0.08},1,True,False,correct,wrong,0
+ant,correct,{'anticipation': 0.08},1,True,True,correct,correct,0
+ant,correct,{'anticipation': 0.08},2,False,True,correct,correct,0
+ant,correct,{'anticipation': 0.08},2,True,False,correct,wrong,0
+ant,correct,{'anticipation': 0.08},2,True,True,correct,correct,0
+ant,correct,{'anticipation': 0.15},0,False,True,correct,correct,0
+ant,correct,{'anticipation': 0.15},0,True,False,correct,wrong,0
+ant,correct,{'anticipation': 0.15},0,True,True,correct,correct,0
+ant,correct,{'anticipation': 0.15},1,False,True,correct,correct,0
+ant,correct,{'anticipation': 0.15},1,True,False,correct,wrong,0
+ant,correct,{'anticipation': 0.15},1,True,True,correct,correct,0
+ant,correct,{'anticipation': 0.15},2,False,True,correct,correct,0
+ant,correct,{'anticipation': 0.15},2,True,False,correct,wrong,0
+ant,correct,{'anticipation': 0.15},2,True,True,correct,correct,0
+ant,correct,{'anticipation': 0.25},0,False,True,correct,correct,0
+ant,correct,{'anticipation': 0.25},0,True,False,correct,correct,0
+ant,correct,{'anticipation': 0.25},0,True,True,correct,correct,0
+ant,correct,{'anticipation': 0.25},1,False,True,correct,correct,0
+ant,correct,{'anticipation': 0.25},1,True,False,correct,correct,0
+ant,correct,{'anticipation': 0.25},1,True,True,correct,correct,0
+ant,correct,{'anticipation': 0.25},2,False,True,correct,correct,0
+ant,correct,{'anticipation': 0.25},2,True,False,correct,correct,0
+ant,correct,{'anticipation': 0.25},2,True,True,correct,correct,0
+ant,absent,{'anticipation': 0.0},0,False,True,absent,absent,0
+ant,absent,{'anticipation': 0.0},0,True,False,absent,wrong,0
+ant,absent,{'anticipation': 0.0},0,True,True,absent,absent,0
+ant,absent,{'anticipation': 0.0},1,False,True,absent,absent,0
+ant,absent,{'anticipation': 0.0},1,True,False,absent,wrong,0
+ant,absent,{'anticipation': 0.0},1,True,True,absent,absent,0
+ant,absent,{'anticipation': 0.0},2,False,True,absent,correct,0
+ant,absent,{'anticipation': 0.0},2,True,False,absent,wrong,0
+ant,absent,{'anticipation': 0.0},2,True,True,absent,correct,0
+ant,exaggerated,{'anticipation': 0.8},0,False,True,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 0.8},0,True,False,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 0.8},0,True,True,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 0.8},1,False,True,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 0.8},1,True,False,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 0.8},1,True,True,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 0.8},2,False,True,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 0.8},2,True,False,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 0.8},2,True,True,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 1.2},0,False,True,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 1.2},0,True,False,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 1.2},0,True,True,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 1.2},1,False,True,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 1.2},1,True,False,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 1.2},1,True,True,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 1.2},2,False,True,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 1.2},2,True,False,exaggerated,exaggerated,0
+ant,exaggerated,{'anticipation': 1.2},2,True,True,exaggerated,exaggerated,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 180}",0,False,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 180}",0,True,False,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 180}",0,True,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 180}",1,False,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 180}",1,True,False,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 180}",1,True,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 180}",2,False,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 180}",2,True,False,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 180}",2,True,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 90}",0,False,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 90}",0,True,False,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 90}",0,True,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 90}",1,False,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 90}",1,True,False,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 90}",1,True,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 90}",2,False,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 90}",2,True,False,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.15, 'direction_deg': 90}",2,True,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.25, 'direction_deg': 120}",0,False,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.25, 'direction_deg': 120}",0,True,False,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.25, 'direction_deg': 120}",0,True,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.25, 'direction_deg': 120}",1,False,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.25, 'direction_deg': 120}",1,True,False,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.25, 'direction_deg': 120}",1,True,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.25, 'direction_deg': 120}",2,False,True,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.25, 'direction_deg': 120}",2,True,False,wrong,wrong,0
+ant,wrong,"{'anticipation': 0.25, 'direction_deg': 120}",2,True,True,wrong,wrong,0
+sio,correct,{'k': 1.5},0,False,True,correct,correct,0
+sio,correct,{'k': 1.5},0,True,False,correct,absent,0
+sio,correct,{'k': 1.5},0,True,True,correct,correct,0
+sio,correct,{'k': 1.5},1,False,True,correct,correct,0
+sio,correct,{'k': 1.5},1,True,False,correct,wrong,0
+sio,correct,{'k': 1.5},1,True,True,correct,correct,0
+sio,correct,{'k': 1.5},2,False,True,correct,correct,0
+sio,correct,{'k': 1.5},2,True,False,correct,absent,0
+sio,correct,{'k': 1.5},2,True,True,correct,correct,0
+sio,correct,{'k': 2},0,False,True,correct,correct,0
+sio,correct,{'k': 2},0,True,False,correct,wrong,0
+sio,correct,{'k': 2},0,True,True,correct,correct,0
+sio,correct,{'k': 2},1,False,True,correct,correct,0
+sio,correct,{'k': 2},1,True,False,correct,wrong,0
+sio,correct,{'k': 2},1,True,True,correct,correct,0
+sio,correct,{'k': 2},2,False,True,correct,correct,0
+sio,correct,{'k': 2},2,True,False,correct,absent,0
+sio,correct,{'k': 2},2,True,True,correct,correct,0
+sio,correct,{'k': 3},0,False,True,correct,correct,0
+sio,correct,{'k': 3},0,True,False,correct,absent,0
+sio,correct,{'k': 3},0,True,True,correct,correct,0
+sio,correct,{'k': 3},1,False,True,correct,correct,0
+sio,correct,{'k': 3},1,True,False,correct,wrong,0
+sio,correct,{'k': 3},1,True,True,correct,correct,0
+sio,correct,{'k': 3},2,False,True,correct,correct,0
+sio,correct,{'k': 3},2,True,False,correct,wrong,0
+sio,correct,{'k': 3},2,True,True,correct,correct,0
+sio,correct,{'k': 5},0,False,True,correct,correct,0
+sio,correct,{'k': 5},0,True,False,correct,wrong,0
+sio,correct,{'k': 5},0,True,True,correct,correct,0
+sio,correct,{'k': 5},1,False,True,correct,correct,0
+sio,correct,{'k': 5},1,True,False,correct,absent,0
+sio,correct,{'k': 5},1,True,True,correct,correct,0
+sio,correct,{'k': 5},2,False,True,absent,correct,0
+sio,correct,{'k': 5},2,True,False,absent,wrong,0
+sio,correct,{'k': 5},2,True,True,absent,correct,0
+sio,absent,{'k': 1},0,False,True,absent,absent,0
+sio,absent,{'k': 1},0,True,False,absent,absent,0
+sio,absent,{'k': 1},0,True,True,absent,absent,0
+sio,absent,{'k': 1},1,False,True,absent,absent,0
+sio,absent,{'k': 1},1,True,False,absent,wrong,0
+sio,absent,{'k': 1},1,True,True,absent,absent,0
+sio,absent,{'k': 1},2,False,True,absent,absent,0
+sio,absent,{'k': 1},2,True,False,absent,absent,0
+sio,absent,{'k': 1},2,True,True,absent,absent,0
+sio,wrong,"{'k': 1.5, 'mode': 'reversed'}",0,False,True,wrong,wrong,0
+sio,wrong,"{'k': 1.5, 'mode': 'reversed'}",0,True,False,wrong,wrong,0
+sio,wrong,"{'k': 1.5, 'mode': 'reversed'}",0,True,True,wrong,wrong,0
+sio,wrong,"{'k': 1.5, 'mode': 'reversed'}",1,False,True,wrong,wrong,0
+sio,wrong,"{'k': 1.5, 'mode': 'reversed'}",1,True,False,wrong,wrong,0
+sio,wrong,"{'k': 1.5, 'mode': 'reversed'}",1,True,True,wrong,wrong,0
+sio,wrong,"{'k': 1.5, 'mode': 'reversed'}",2,False,True,wrong,wrong,0
+sio,wrong,"{'k': 1.5, 'mode': 'reversed'}",2,True,False,wrong,wrong,0
+sio,wrong,"{'k': 1.5, 'mode': 'reversed'}",2,True,True,wrong,wrong,0
+sio,wrong,"{'k': 2, 'mode': 'reversed'}",0,False,True,wrong,wrong,0
+sio,wrong,"{'k': 2, 'mode': 'reversed'}",0,True,False,wrong,wrong,0
+sio,wrong,"{'k': 2, 'mode': 'reversed'}",0,True,True,wrong,wrong,0
+sio,wrong,"{'k': 2, 'mode': 'reversed'}",1,False,True,wrong,wrong,0
+sio,wrong,"{'k': 2, 'mode': 'reversed'}",1,True,False,wrong,wrong,0
+sio,wrong,"{'k': 2, 'mode': 'reversed'}",1,True,True,wrong,wrong,0
+sio,wrong,"{'k': 2, 'mode': 'reversed'}",2,False,True,wrong,wrong,0
+sio,wrong,"{'k': 2, 'mode': 'reversed'}",2,True,False,wrong,wrong,0
+sio,wrong,"{'k': 2, 'mode': 'reversed'}",2,True,True,wrong,wrong,0
+arc,correct,"{'k': 2, 'arc': 0.1}",0,False,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.1}",0,True,False,correct,wrong,0
+arc,correct,"{'k': 2, 'arc': 0.1}",0,True,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.1}",1,False,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.1}",1,True,False,correct,wrong,0
+arc,correct,"{'k': 2, 'arc': 0.1}",1,True,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.1}",2,False,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.1}",2,True,False,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.1}",2,True,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.2}",0,False,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.2}",0,True,False,correct,wrong,0
+arc,correct,"{'k': 2, 'arc': 0.2}",0,True,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.2}",1,False,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.2}",1,True,False,correct,wrong,0
+arc,correct,"{'k': 2, 'arc': 0.2}",1,True,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.2}",2,False,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.2}",2,True,False,correct,wrong,0
+arc,correct,"{'k': 2, 'arc': 0.2}",2,True,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.35}",0,False,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.35}",0,True,False,correct,wrong,0
+arc,correct,"{'k': 2, 'arc': 0.35}",0,True,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.35}",1,False,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.35}",1,True,False,correct,wrong,0
+arc,correct,"{'k': 2, 'arc': 0.35}",1,True,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.35}",2,False,True,correct,correct,0
+arc,correct,"{'k': 2, 'arc': 0.35}",2,True,False,correct,wrong,0
+arc,correct,"{'k': 2, 'arc': 0.35}",2,True,True,correct,correct,0
+arc,absent,"{'k': 2, 'arc': 0.0}",0,False,True,absent,absent,0
+arc,absent,"{'k': 2, 'arc': 0.0}",0,True,False,absent,absent,0
+arc,absent,"{'k': 2, 'arc': 0.0}",0,True,True,absent,absent,0
+arc,absent,"{'k': 2, 'arc': 0.0}",1,False,True,absent,absent,0
+arc,absent,"{'k': 2, 'arc': 0.0}",1,True,False,absent,correct,0
+arc,absent,"{'k': 2, 'arc': 0.0}",1,True,True,absent,absent,0
+arc,absent,"{'k': 2, 'arc': 0.0}",2,False,True,absent,absent,0
+arc,absent,"{'k': 2, 'arc': 0.0}",2,True,False,absent,correct,0
+arc,absent,"{'k': 2, 'arc': 0.0}",2,True,True,absent,absent,0
+arc,exaggerated,"{'k': 2, 'arc': 0.7}",0,False,True,exaggerated,exaggerated,0
+arc,exaggerated,"{'k': 2, 'arc': 0.7}",0,True,False,exaggerated,wrong,0
+arc,exaggerated,"{'k': 2, 'arc': 0.7}",0,True,True,exaggerated,exaggerated,0
+arc,exaggerated,"{'k': 2, 'arc': 0.7}",1,False,True,exaggerated,exaggerated,0
+arc,exaggerated,"{'k': 2, 'arc': 0.7}",1,True,False,exaggerated,wrong,0
+arc,exaggerated,"{'k': 2, 'arc': 0.7}",1,True,True,exaggerated,exaggerated,0
+arc,exaggerated,"{'k': 2, 'arc': 0.7}",2,False,True,exaggerated,exaggerated,0
+arc,exaggerated,"{'k': 2, 'arc': 0.7}",2,True,False,exaggerated,wrong,0
+arc,exaggerated,"{'k': 2, 'arc': 0.7}",2,True,True,exaggerated,exaggerated,0
+arc,exaggerated,"{'k': 2, 'arc': 0.9}",0,False,True,exaggerated,correct,21
+arc,exaggerated,"{'k': 2, 'arc': 0.9}",0,True,False,exaggerated,wrong,0
+arc,exaggerated,"{'k': 2, 'arc': 0.9}",0,True,True,exaggerated,wrong,0
+arc,exaggerated,"{'k': 2, 'arc': 0.9}",1,False,True,exaggerated,exaggerated,0
+arc,exaggerated,"{'k': 2, 'arc': 0.9}",1,True,False,exaggerated,wrong,25
+arc,exaggerated,"{'k': 2, 'arc': 0.9}",1,True,True,exaggerated,wrong,25
+arc,exaggerated,"{'k': 2, 'arc': 0.9}",2,False,True,exaggerated,exaggerated,0
+arc,exaggerated,"{'k': 2, 'arc': 0.9}",2,True,False,exaggerated,wrong,22
+arc,exaggerated,"{'k': 2, 'arc': 0.9}",2,True,True,exaggerated,wrong,22
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.04}",0,False,True,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.04}",0,True,False,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.04}",0,True,True,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.04}",1,False,True,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.04}",1,True,False,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.04}",1,True,True,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.04}",2,False,True,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.04}",2,True,False,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.04}",2,True,True,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.06}",0,False,True,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.06}",0,True,False,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.06}",0,True,True,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.06}",1,False,True,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.06}",1,True,False,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.06}",1,True,True,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.06}",2,False,True,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.06}",2,True,False,wrong,wrong,0
+arc,wrong,"{'k': 2, 'arc': 0.15, 'zigzag': 0.06}",2,True,True,wrong,wrong,0

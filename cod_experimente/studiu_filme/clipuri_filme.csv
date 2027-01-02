@@ -1,0 +1,5 @@
+# Un rând = un clip cu o singură mișcare clară a unui personaj, fără tăieturi de montaj.
+# fisier: calea spre film, relativă la folderul studiu_filme (ex. filme/big_buck_bunny.mp4)
+# start, sfarsit: în secunde (ex. 1 min 23,5 s = 83.5)
+# principii: ce se evaluează, separate prin ; (ant = anticipare, sio = slow in/out, arc = arcuri)
+film,fisier,start,sfarsit,personaj,principii,descriere
